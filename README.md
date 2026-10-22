@@ -12,6 +12,7 @@
 - [Main Branch Check](https://github.com/jaymzh/main-branch-check-action) - A GitHub action for checking the primary branch from a PR (javascript)
 - [Kubectl Daemons](https://github.com/jaymzh/kubectl-daemons) - A kubectl plugin to make working with daemonsets easier (golang)
 - [Line Cook](https://github.com/jaymzh/line-cook) - A dependabot-style bot for keeping Chef cookbooks updated (python)
+- [IPv6 Gateway Scripts](https://github.com/jaymzh/v6-gw-scripts) - Scripts to request and configure IPv6 blocks (shell)
 - [PGP Individual UID Signer (pius)](https://github.com/jaymzh/pius/) - Software to help automate the verification and signing of many UIDs on many keys (python)
 - [Concordance](https://github.com/jaymzh/concordance/) - Cross-platform software to program Logitech® Harmony™ universal remote controls (C/C++)
 - [mime_dump](https://github.com/jaymzh/mime_dump/) - Configurable utility to parse and output various MIME pieces of a MIME message in various different ways for debugging or viewing complex MIME documents (perl)
