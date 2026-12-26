@@ -4,6 +4,7 @@
 
 ### Primary Maintainer
 
+- [pqc-utils](https://github.com/jaymzh/pqc-utils) - A post-quantum readiness helper (python)
 - [IP Tables State](https://github.com/jaymzh/iptstate/) - A tool to display stateful connections across an iptables/nftables firewall in a curses display (C++)
 - [SugarJar](https://github.com/jaymzh/sugarjar/) - A wrapper for `git` and `gh`/`hub` to make working with git and GitHub easier (ruby)
 - [oss-stats](https://github.com/jaymzh/oss-stats/) - A suite of tools for reporting on the health of F/OSS communities (ruby)
@@ -12,6 +13,7 @@
 - [Main Branch Check](https://github.com/jaymzh/main-branch-check-action) - A GitHub action for checking the primary branch from a PR (javascript)
 - [Kubectl Daemons](https://github.com/jaymzh/kubectl-daemons) - A kubectl plugin to make working with daemonsets easier (golang)
 - [Line Cook](https://github.com/jaymzh/line-cook) - A dependabot-style bot for keeping Chef cookbooks updated (python)
+- [collectd-apachelog-ng](https://github.com/jaymzh/collectd-apachelog-ng) - A fork of collectd-apachelog-ng that adds python3 and multisite support (python)
 - [IPv6 Gateway Scripts](https://github.com/jaymzh/v6-gw-scripts) - Scripts to request and configure IPv6 blocks (shell)
 - [PGP Individual UID Signer (pius)](https://github.com/jaymzh/pius/) - Software to help automate the verification and signing of many UIDs on many keys (python)
 - [Concordance](https://github.com/jaymzh/concordance/) - Cross-platform software to program Logitech® Harmony™ universal remote controls (C/C++)
